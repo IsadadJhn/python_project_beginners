@@ -4,7 +4,7 @@ This project is uses library qrcode to make an qr code
 ---
 ## Builth with
 - python 3.9+
-- qr code
+- qrcode
 ---
 ## setup and installation
 ```bash id="6ncgzj"
