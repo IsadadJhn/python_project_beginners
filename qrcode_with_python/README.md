@@ -1,5 +1,6 @@
 ## About Project
 This project is uses library qrcode to make an qr code
+
 ---
 ## Builth with
 - python 3.9+
